@@ -5,7 +5,7 @@
 
 // ---------- Stepper drivers ----------
 #define TMC_BAUD          115200
-#define R_SENSE           0.62f     // .62 ohms - IMPORTANT this must change if d
+#define R_SENSE           0.62f     // .62 ohms - IMPORTANT this must change if motors change
 #define ADDR_PAN          0         // MS1 = GND, MS2 = GND
 #define ADDR_TILT         1         // MS1 = 3V3, MS2 = GND
 #define RUN_CURRENT_MA    250       // RMS. ~350 mA peak = motor rating (IRUN 28)

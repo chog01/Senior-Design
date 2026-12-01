@@ -1,6 +1,8 @@
 #ifndef TMCStepper_UTILITY_h
 #define TMCStepper_UTILITY_h
 
+#include <Arduino.h>
+
 void print_HEX(uint32_t data) {
   for(uint8_t B=24; B>=4; B-=8){
     Serial.print((data>>(B+4))&0xF, HEX);
